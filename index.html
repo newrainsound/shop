@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>트리하우스 | 크리스마스 트리와 오너먼트</title>
+  <meta name="description" content="집과 매장을 저렴하고 예쁘게 꾸미는 크리스마스 트리, 모루, 오너먼트, 리스, 가랜드 쇼핑몰 트리하우스">
+  <meta name="theme-color" content="#081f17">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main" id="skip-link">본문으로 바로 가기</a>
+
+  <!-- ===== 머리말 ===== -->
+  <header class="header">
+    <div class="wrap header-row">
+      <a class="logo" href="#/">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4L56 30H47L60 50H4L17 30H8z" fill="#f1f6f2"/><path d="M25 50V38h14v22H25z" fill="#c8202f"/></svg>
+        트리하우스
+      </a>
+
+      <form class="search" id="search-form" role="search">
+        <label class="sr-only" for="search-input">상품 검색</label>
+        <input type="search" id="search-input" placeholder="트리, 리스, 산타 양말" autocomplete="off" maxlength="40">
+        <button type="submit">검색</button>
+      </form>
+
+      <div class="account" id="account">
+        <a href="#/login" data-guest>로그인</a>
+        <a href="#/signup" data-guest>회원가입</a>
+        <a href="#/mypage" data-member hidden>마이페이지</a>
+        <button type="button" id="logout-button" data-member hidden>로그아웃</button>
+        <a class="cart-link" href="#/cart">장바구니 <span class="cart-count" id="cart-count">0</span></a>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="상품 분류">
+      <ul class="wrap nav-list" id="nav-list">
+        <li><a href="#/shop">전체 상품</a></li>
+        <li><a href="#/shop?category=트리 세트">트리 세트</a></li>
+        <li><a href="#/shop?category=트리 단품">트리 단품</a></li>
+        <li><a href="#/shop?category=모루">모루</a></li>
+        <li><a href="#/shop?category=오너먼트">오너먼트</a></li>
+        <li><a href="#/shop?category=리스">리스</a></li>
+        <li><a href="#/shop?category=가랜드">가랜드</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== 본문: 주소(#/...)에 맞는 화면 하나만 보입니다 ===== -->
+  <main id="main" tabindex="-1">
+
+    <!-- 첫 화면 -->
+    <div class="view" data-view="home">
+
+      <section class="hero" id="hero" aria-label="추천 사진 슬라이드" aria-roledescription="슬라이드">
+        <div class="wrap hero-grid">
+          <div class="house">
+            <div class="house-window">
+              <img class="slide-photo is-active" src="img/slide-1-tree-set.jpg" width="1000" height="1000" alt="창이 넓은 거실에 빨강과 흰색 오너먼트로 꾸민 완성 트리가 놓인 모습">
+              <img class="slide-photo" src="img/slide-2-moru.jpg" width="650" height="650" alt="트리에 두른 금빛 줄 장식과 여러 색의 볼 오너먼트를 가까이 찍은 모습">
+              <img class="slide-photo" src="img/slide-3-ornament.jpg" width="1000" height="1000" alt="전나무 가지에 걸린 빨간 양말과 빨간 유리 오너먼트를 가까이 찍은 모습">
+              <img class="slide-photo" src="img/slide-4-wreath.jpg" width="1000" height="1000" alt="짙은 초록색 문에 솔방울과 금빛 장식이 달린 리스가 걸린 모습">
+            </div>
+            <svg class="house-roof" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-3 21.2L50 0L103 21.2" vector-effect="non-scaling-stroke"/></svg>
+          </div>
+
+          <div class="hero-text">
+            <div class="slide-texts">
+              <div class="slide-text is-active">
+                <h1>거실에 놓으면<br>바로 크리스마스</h1>
+                <p>트리, 전구, 오너먼트를 한 상자에 담았어요. 따로 고르지 않아도 색이 어울립니다.</p>
+                <a class="button" href="#/shop?category=트리 세트">트리 세트 보기</a>
+              </div>
+              <div class="slide-text">
+                <h2>한 줄만 둘러도<br>트리가 풍성하게</h2>
+                <p>빈 곳이 보이는 트리에는 모루가 가장 빠르고 저렴해요. 2m 한 줄 1,900원부터.</p>
+                <a class="button" href="#/shop?category=모루">모루 보기</a>
+              </div>
+              <div class="slide-text">
+                <h2>작년 트리에<br>빨간 포인트만 새로</h2>
+                <p>트리는 그대로 두고 오너먼트만 바꿔도 분위기가 달라져요. 3,900원부터 고를 수 있어요.</p>
+                <a class="button" href="#/shop?category=오너먼트">오너먼트 보기</a>
+              </div>
+              <div class="slide-text">
+                <h2>문을 여는 순간<br>먼저 반기는 리스</h2>
+                <p>현관과 매장 문에 걸기만 하면 끝. 트리 놓을 자리가 없어도 괜찮아요.</p>
+                <a class="button" href="#/shop?category=리스">리스 보기</a>
+              </div>
+            </div>
+            <div class="slide-controls">
+              <button type="button" class="slide-dot is-active" data-slide="0" aria-label="1번 사진 보기" aria-current="true"></button>
+              <button type="button" class="slide-dot" data-slide="1" aria-label="2번 사진 보기"></button>
+              <button type="button" class="slide-dot" data-slide="2" aria-label="3번 사진 보기"></button>
+              <button type="button" class="slide-dot" data-slide="3" aria-label="4번 사진 보기"></button>
+              <button type="button" class="slide-pause" id="slide-pause">멈춤</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="village" aria-labelledby="village-title">
+        <div class="wrap">
+          <h2 id="village-title">무엇을 꾸미시나요?</h2>
+          <ul class="village-list" id="village-list"></ul>
+        </div>
+      </section>
+
+      <section class="section wrap" aria-labelledby="set-title">
+        <div class="section-head">
+          <h2 id="set-title">한 번에 끝나는 트리 세트</h2>
+          <a href="#/shop?category=트리 세트">트리 세트 모두 보기</a>
+        </div>
+        <ul class="product-grid" id="home-sets"></ul>
+      </section>
+
+      <section class="section wrap" aria-labelledby="budget-title">
+        <h2 id="budget-title">예산부터 정하고 고르기</h2>
+        <ul class="budget-list" id="budget-list"></ul>
+      </section>
+
+      <section class="section wrap" aria-labelledby="small-title">
+        <div class="section-head">
+          <h2 id="small-title">만 원 아래로 바꾸는 분위기</h2>
+          <a href="#/shop?price=10000">만 원 이하 모두 보기</a>
+        </div>
+        <ul class="product-grid" id="home-small"></ul>
+      </section>
+
+      <section class="section wrap grade-section" aria-labelledby="grade-title">
+        <div>
+          <h2 id="grade-title">살수록 높아지는 적립</h2>
+          <p>가입하면 바로 <strong id="join-point"></strong>를 드려요. 누적 구매 금액이 쌓이면 등급이 올라가고, 다음 주문부터 더 많이 적립됩니다.</p>
+          <p>포인트는 결제할 때 1P를 1원처럼 쓸 수 있어요.</p>
+          <a class="button" href="#/signup" data-guest>회원가입</a>
+          <a class="button" href="#/mypage" data-member hidden>내 등급 보기</a>
+        </div>
+        <ol class="grade-tree" id="grade-tree"></ol>
+      </section>
+    </div>
+
+    <!-- 상품 목록 -->
+    <section class="view wrap page" data-view="shop" hidden>
+      <h1 id="shop-title">전체 상품</h1>
+      <div class="filters">
+        <div class="chips" id="category-chips" role="group" aria-label="분류 고르기"></div>
+        <div class="selects">
+          <label>가격 <select id="price-filter"></select></label>
+          <label>정렬
+            <select id="sort-select">
+              <option value="">추천순</option>
+              <option value="low">낮은 가격순</option>
+              <option value="high">높은 가격순</option>
+              <option value="name">이름순</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <ul class="product-grid" id="product-list"></ul>
+      <div class="empty" id="product-empty" hidden>
+        <p>조건에 맞는 상품이 없어요. 검색어를 줄이거나 가격 조건을 넓혀 보세요.</p>
+        <a class="button" href="#/shop">전체 상품 보기</a>
+      </div>
+    </section>
+
+    <!-- 상품 상세 -->
+    <section class="view wrap page" data-view="product" hidden>
+      <div id="product-detail"></div>
+      <h2 class="related-title">같은 분류의 다른 상품</h2>
+      <ul class="product-grid" id="related-list"></ul>
+    </section>
+
+    <!-- 장바구니 -->
+    <section class="view wrap page" data-view="cart" hidden>
+      <h1>장바구니</h1>
+      <div class="two-column" id="cart-content">
+        <ul class="cart-list" id="cart-list"></ul>
+        <aside class="summary" aria-label="합계">
+          <dl id="cart-summary"></dl>
+          <p class="note" id="cart-shipping-note"></p>
+          <a class="button wide" href="#/checkout">주문하기</a>
+        </aside>
+      </div>
+      <div class="empty" id="cart-empty" hidden>
+        <p>장바구니가 비어 있어요. 마음에 드는 장식을 담아 보세요.</p>
+        <a class="button" href="#/shop">상품 보러 가기</a>
+      </div>
+    </section>
+
+    <!-- 체험 결제 -->
+    <section class="view wrap page" data-view="checkout" hidden>
+      <h1>주문하기</h1>
+      <p class="notice">체험 결제입니다. 실제로 돈이 나가거나 상품이 배송되지 않고, 주문 내역만 남습니다.</p>
+      <form class="two-column" id="checkout-form">
+        <div>
+          <fieldset>
+            <legend>받는 분</legend>
+            <label for="order-name">이름</label>
+            <input id="order-name" name="name" autocomplete="name" maxlength="30" required>
+            <label for="order-phone">연락처</label>
+            <input id="order-phone" name="phone" type="tel" autocomplete="tel" placeholder="010-0000-0000" pattern="0[0-9]{1,2}-?[0-9]{3,4}-?[0-9]{4}" title="010-0000-0000 형식으로 입력해 주세요" required>
+            <label for="order-address">주소</label>
+            <input id="order-address" name="address" autocomplete="street-address" maxlength="100" required>
+            <label for="order-memo">배송 메모 (선택)</label>
+            <input id="order-memo" name="memo" maxlength="60">
+          </fieldset>
+          <fieldset>
+            <legend>포인트</legend>
+            <label for="order-point">사용할 포인트 <span class="label-side" id="point-balance"></span></label>
+            <div class="inline-field">
+              <input id="order-point" name="point" type="number" inputmode="numeric" min="0" step="1" value="0">
+              <button type="button" class="button ghost" id="use-all-point">모두 사용</button>
+            </div>
+          </fieldset>
+        </div>
+        <aside class="summary" aria-label="결제 금액">
+          <ul class="order-lines" id="checkout-lines"></ul>
+          <dl id="checkout-summary"></dl>
+          <p class="error" id="checkout-error" role="alert"></p>
+          <button type="submit" class="button wide">체험 결제하기</button>
+        </aside>
+      </form>
+    </section>
+
+    <!-- 주문 완료 · 주문 상세 -->
+    <section class="view wrap page narrow" data-view="order" hidden>
+      <div id="order-detail"></div>
+    </section>
+
+    <!-- 로그인 -->
+    <section class="view wrap page form-page" data-view="login" hidden>
+      <h1>로그인</h1>
+      <form id="login-form">
+        <label for="login-email">이메일</label>
+        <input id="login-email" name="email" type="email" autocomplete="email" required>
+        <label for="login-password">비밀번호</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+        <p class="error" id="login-error" role="alert"></p>
+        <button type="submit" class="button wide">로그인</button>
+      </form>
+      <p>처음이신가요? <a href="#/signup">회원가입</a></p>
+    </section>
+
+    <!-- 회원가입 -->
+    <section class="view wrap page form-page" data-view="signup" hidden>
+      <h1>회원가입</h1>
+      <p class="notice">연습용 쇼핑몰이라 회원 정보가 이 브라우저에만 저장됩니다. 평소에 쓰는 비밀번호는 입력하지 마세요.</p>
+      <form id="signup-form">
+        <label for="signup-name">이름</label>
+        <input id="signup-name" name="name" autocomplete="name" maxlength="30" required>
+        <label for="signup-email">이메일</label>
+        <input id="signup-email" name="email" type="email" autocomplete="email" maxlength="80" required>
+        <label for="signup-password">비밀번호 <span class="label-side">8자 이상</span></label>
+        <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+        <label for="signup-password2">비밀번호 확인</label>
+        <input id="signup-password2" name="password2" type="password" autocomplete="new-password" minlength="8" required>
+        <p class="error" id="signup-error" role="alert"></p>
+        <button type="submit" class="button wide">회원가입</button>
+      </form>
+      <p>이미 회원이신가요? <a href="#/login">로그인</a></p>
+    </section>
+
+    <!-- 마이페이지 -->
+    <section class="view wrap page" data-view="mypage" hidden>
+      <h1 id="mypage-title">마이페이지</h1>
+      <div class="my-status" id="my-status"></div>
+      <h2>주문 내역</h2>
+      <ul class="order-list" id="order-list"></ul>
+      <h2>포인트 내역</h2>
+      <ul class="point-list" id="point-list"></ul>
+    </section>
+
+    <!-- 없는 주소 -->
+    <section class="view wrap page" data-view="notfound" hidden>
+      <div class="empty">
+        <h1>찾는 화면이 없어요</h1>
+        <p>주소가 바뀌었거나 판매하지 않는 상품일 수 있어요.</p>
+        <a class="button" href="#/shop">전체 상품 보기</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 꼬리말 ===== -->
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer-name">트리하우스</p>
+      <p>크리스마스 트리와 오너먼트를 저렴하고 예쁘게. 교육 과정에서 만든 연습용 쇼핑몰로, 실제 결제와 배송은 이루어지지 않습니다.</p>
+      <p>첫 화면 사진 출처: <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a></p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
